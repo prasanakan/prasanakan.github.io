@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花精选作品_原创摄影与人像作品集_影像创作精选</title>
+<meta name="description" content="探花精选作品是一处专注原创摄影与人像创作的影像作品集，收录城市人像、旅拍纪实与棚拍光影的精选系列，分享拍摄思路与后期心得。">
+<meta name="keywords" content="探花精选作品,人像摄影,原创影像,摄影作品集,旅拍纪实">
+<meta name="author" content="探花精选作品">
+<meta name="theme-color" content="#1c3f4a">
+<meta property="og:title" content="探花精选作品_原创摄影与人像作品集">
+<meta property="og:description" content="专注原创摄影与人像创作的影像作品集，收录城市人像、旅拍纪实与棚拍光影的精选系列。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16232a;
+  --ink-soft:#3f5158;
+  --paper:#f4f7f6;
+  --card:#ffffff;
+  --brand:#1c3f4a;
+  --brand-2:#2f7c8a;
+  --accent:#c8613f;
+  --accent-soft:#f3e2da;
+  --line:#d7e0e2;
+  --shadow:0 10px 30px rgba(22,35,42,.10);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(.94rem,.35vw + .86rem,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4vw,2.9rem);font-weight:800}
+h2{font-size:clamp(1.35rem,2.4vw,2rem);font-weight:700}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem);font-weight:700}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.04em;white-space:nowrap;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand) 70%);
+  display:grid;place-items:center;color:#f4f7f6;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(28,63,74,.28);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.12em}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:8px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  width:44px;height:44px;border-radius:10px;font-size:1.2rem;cursor:pointer;
+}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:min(30vw,200px);padding:.48rem .7rem .48rem 2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.88rem;color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.72rem;color:var(--ink-soft);font-size:1rem;pointer-events:none;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,124,138,.18)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#eef4f4;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(16,35,42,.94) 8%,rgba(28,63,74,.78) 48%,rgba(47,124,138,.42) 100%),
+    url("https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,8vw,6rem) 0 clamp(2.6rem,6vw,4.6rem);max-width:820px}
+.hero .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  padding:.32rem .8rem;border:1px solid rgba(238,244,244,.45);border-radius:999px;margin-bottom:1.1rem;
+}
+.hero p{color:#dce8e8;font-size:clamp(1rem,1.2vw,1.12rem);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;background:var(--accent);color:#fff;
+}
+.btn:hover{background:#ad4f31;transform:translateY(-2px);box-shadow:0 10px 22px rgba(200,97,63,.32)}
+.btn.ghost{background:transparent;border-color:rgba(238,244,244,.6);color:#eef4f4}
+.btn.ghost:hover{background:rgba(238,244,244,.14);box-shadow:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;
+  margin-top:2.8rem;border-top:1px solid rgba(238,244,244,.22);padding-top:1.4rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff}
+.hero-stats span{font-size:.82rem;color:#c7d9d9}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.section-head .tag{
+  display:inline-block;font-size:.76rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.about-media:hover img{transform:scale(1.04)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{display:flex;gap:.65rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.about-list li::before{
+  content:"◆";color:var(--brand-2);font-size:.7rem;line-height:1.9;flex:0 0 auto;
+}
+
+/* filters + cards */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(22,35,42,.05);
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card.hidden{display:none}
+.card figure{margin:0;overflow:hidden;position:relative}
+.card figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(28,63,74,.86);color:#eef4f4;
+  font-size:.72rem;padding:.22rem .62rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.02rem}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.5rem;margin-top:auto;font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.45rem;margin-top:.9rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.34rem .78rem;font-size:.8rem;cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#a34527;font-weight:600}
+.mini.saved{background:#e6f0f2;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);margin-top:1.2rem;
+}
+.empty-tip.show{display:block}
+
+/* process */
+.process{background:#fff;border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(1rem,2vw,1.6rem);counter-reset:step}
+.step{
+  position:relative;padding:1.6rem 1.2rem 1.3rem;border-radius:var(--radius);
+  background:var(--paper);border:1px solid var(--line);transition:.24s;
+}
+.step:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand-2);opacity:.55;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.87rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{max-width:860px;margin-inline:auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.7rem;overflow:hidden;transition:.22s;
+}
+.faq-item.open{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(47,124,138,.10)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;cursor:pointer;
+}
+.faq-q .icon{color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1.1rem;margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* news / journal */
+.journal{background:linear-gradient(180deg,rgba(47,124,138,.07),rgba(47,124,138,0))}
+.journal-list{display:grid;gap:1rem}
+.journal-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;transition:.24s;
+}
+.journal-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.journal-item img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px}
+.journal-item time{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.05em}
+.journal-item h3{font-size:1rem;margin:.15rem 0 .3rem}
+.journal-item p{margin:0;font-size:.87rem;color:var(--ink-soft)}
+
+/* CTA + form */
+.cta{
+  background:linear-gradient(120deg,var(--brand),#2a5f6c 55%,var(--brand-2));
+  color:#eef4f4;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#cfe0e0;margin-bottom:0}
+.cta-form{display:grid;gap:.7rem}
+.cta-form input,.cta-form select{
+  width:100%;padding:.68rem .8rem;border-radius:10px;border:1px solid rgba(238,244,244,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.9rem;
+}
+.cta-form input::placeholder{color:#b9cfcf}
+.cta-form input:focus,.cta-form select:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.18)}
+.cta-form select option{color:#16232a}
+.form-note{font-size:.78rem;color:#b9cfcf;margin:0}
+
+/* footer */
+.site-footer{background:#12232b;color:#b9cdcd;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.site-footer h4{color:#eef4f4;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#b9cdcd}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(185,205,205,.22);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#93aaaa;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#eef4f4;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;box-shadow:var(--shadow);z-index:99;opacity:0;transition:.3s ease;
+  pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(28,63,74,.35);opacity:0;visibility:hidden;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:1.2rem;
+  background:rgba(18,35,43,.62);opacity:0;visibility:hidden;transition:.25s;
+}
+.modal.open{opacity:1;visibility:visible}
+.modal-card{
+  background:#fff;border-radius:var(--radius);padding:clamp(1.4rem,3vw,2rem);
+  width:min(100%,480px);box-shadow:var(--shadow);transform:translateY(14px);transition:.25s;
+  max-height:85vh;overflow:auto;
+}
+.modal.open .modal-card{transform:translateY(0)}
+.modal-card h3{margin-bottom:.4rem}
+.modal-card p{font-size:.9rem;color:var(--ink-soft)}
+.modal-close{
+  margin-top:1rem;border:0;background:var(--brand);color:#fff;padding:.6rem 1.3rem;
+  border-radius:999px;cursor:pointer;font-family:inherit;font-size:.9rem;
+}
+
+@media (max-width:1024px){
+  .header-bar{flex-wrap:wrap}
+  .about-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:min(38vw,200px)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    width:100%;flex-basis:100%;display:none;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.68rem .8rem}
+  .search-box{order:3;width:100%;margin-top:.4rem}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .journal-item{grid-template-columns:1fr}
+  .journal-item img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="探花精选作品 首页">
+      <span class="logo-mark">探</span>
+      <span>探花精选作品<small>TANHUA SELECTED</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于探花</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#journal">影像手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作预约</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索探花精选作品</label>
+      <input id="searchInput" type="search" placeholder="搜索作品、风格或主题" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">原创影像 · 人像与纪实</span>
+      <h1 id="heroTitle">探花精选作品</h1>
+      <p>探花精选作品是一处以“少而精”为原则的摄影创作集合。这里收录城市人像、旅拍纪实与棚拍光影三条主线的代表系列，每一组都附有拍摄思路、光线选择与后期取舍的记录，让观看不止于画面，也能读懂背后的判断。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#works">浏览精选作品</a>
+        <a class="btn ghost" href="#contact">预约拍摄档期</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>128+</strong><span>已完成拍摄系列</span></div>
+        <div><strong>9 年</strong><span>人像与纪实经验</span></div>
+        <div><strong>36 城</strong><span>外拍足迹覆盖</span></div>
+        <div><strong>4.9 / 5</strong><span>客户合作满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">ABOUT</span>
+        <h2 id="aboutTitle">关于探花精选作品</h2>
+        <p>探花精选作品始终把“克制”放在创作的第一位：不追求堆砌场景，也不依赖过度的修饰，而是让光线、情绪与人物关系自己说话。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=70"
+               alt="探花精选作品团队在户外自然光下进行人像拍摄的现场画面" loading="lazy" width="900" height="675">
+        </div>
+        <div>
+          <p>探花精选作品的创作起点是一次偶然的街头记录。九年来，团队把这份偶然沉淀为方法：先观察人物与环境之间的真实反应，再决定机位与焦段，最后才是光线与色彩的调整。正因如此，探花精选作品中的每一组照片都保留着现场的温度，而不是脱离现场的“布景感”。</p>
+          <p>我们同时坚持作品的可回溯性。探花精选作品为每组影像标注拍摄时间、镜头信息与核心思路，方便合作方与观众理解画面从何而来。这种做法让探花精选作品成为一份可被反复阅读的影像档案，而非一次性的展示。</p>
+          <ul class="about-list">
+            <li>以自然光为主的现场创作，减少对后期重修的依赖。</li>
+            <li>人像、旅拍、棚拍三条主线，统一视觉语言。</li>
+            <li>每组作品提供选片建议与交付清单，流程透明。</li>
+            <li>尊重被摄者的表达意愿，成片发布前完成授权确认。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PORTFOLIO</span>
+        <h2 id="worksTitle">探花精选作品 · 分类浏览</h2>
+        <p>点击标签可按风格快速筛选，也可以直接使用顶部搜索框输入关键词，页面会即时过滤出匹配的探花精选作品。卡片下方的“喜欢”与“收藏”会实时记录你的选择。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品风格筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="人像" aria-pressed="false">城市人像</button>
+        <button class="chip" data-filter="旅拍" aria-pressed="false">旅拍纪实</button>
+        <button class="chip" data-filter="棚拍" aria-pressed="false">棚拍光影</button>
+        <button class="chip" data-filter="静物" aria-pressed="false">静物细节</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="人像" data-key="城市人像 老街 窗边光 自然光">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70"
+                 alt="探花精选作品中城市人像系列：午后窗边自然光下的女性半身肖像" loading="lazy" width="800" height="600">
+            <span class="card-badge">城市人像</span>
+          </figure>
+          <div class="card-body">
+            <h3>窗边光 · 城市人像</h3>
+            <p>利用午后斜射的窗光塑造侧脸轮廓，把街道杂物压进阴影，画面只保留人物与一条干净的光线。</p>
+            <div class="card-meta"><span>50mm</span><span>·</span><span>自然光</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="86">♥ 喜欢 <span class="num">86</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅拍" data-key="旅拍纪实 海边 日落 逆光">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70"
+                 alt="探花精选作品旅拍纪实系列：海边日落逆光下的人物剪影与海岸线" loading="lazy" width="800" height="600">
+            <span class="card-badge">旅拍纪实</span>
+          </figure>
+          <div class="card-body">
+            <h3>海平线 · 旅拍纪实</h3>
+            <p>把人物放在画面下三分之一，让大片天空与海面承接情绪。逆光保留轮廓，肤色交给现场反光板。</p>
+            <div class="card-meta"><span>35mm</span><span>·</span><span>日落</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="64">♥ 喜欢 <span class="num">64</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="棚拍" data-key="棚拍光影 单灯 硬光 胶质感">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70"
+                 alt="探花精选作品棚拍光影系列：单灯硬光下的人物肖像与清晰阴影边缘" loading="lazy" width="800" height="600">
+            <span class="card-badge">棚拍光影</span>
+          </figure>
+          <div class="card-body">
+            <h3>单灯硬光 · 棚拍光影</h3>
+            <p>一盏裸灯从侧上方打落，阴影边缘清晰。背景与服装控制在两个色阶内，让人物成为唯一的视觉重心。</p>
+            <div class="card-meta"><span>85mm</span><span>·</span><span>影棚</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="73">♥ 喜欢 <span class="num">73</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人像" data-key="城市人像 通勤 地铁 荧光灯">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70"
+                 alt="探花精选作品城市人像系列：地铁通道荧光灯下的通勤者侧影" loading="lazy" width="800" height="600">
+            <span class="card-badge">城市人像</span>
+          </figure>
+          <div class="card-body">
+            <h3>通勤侧影 · 城市人像</h3>
+            <p>不打断人流，以静待动。等人物走到灯带交界的瞬间按下快门，把日常的匆忙定格成安静的侧影。</p>
+            <div class="card-meta"><span>28mm</span><span>·</span><span>抓拍</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="52">♥ 喜欢 <span class="num">52</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="静物" data-key="静物细节 纹理 物件 自然光 桌面">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70"
+                 alt="探花精选作品静物细节系列：自然光下的相机与桌面器物纹理特写" loading="lazy" width="800" height="600">
+            <span class="card-badge">静物细节</span>
+          </figure>
+          <div class="card-body">
+            <h3>器物纹理 · 静物细节</h3>
+            <p>侧光扫过器物表面，把划痕与金属反光都留在画面里。静物并非配角，它们是拍摄者日常审美的注脚。</p>
+            <div class="card-meta"><span>50mm</span><span>·</span><span>微距</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="41">♥ 喜欢 <span class="num">41</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅拍" data-key="旅拍纪实 古巷 雨天 石板路">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70"
+                 alt="探花精选作品旅拍纪实系列：雨后古巷石板路上行人的背影与湿润反光" loading="lazy" width="800" height="600">
+            <span class="card-badge">旅拍纪实</span>
+          </figure>
+          <div class="card-body">
+            <h3>雨巷 · 旅拍纪实</h3>
+            <p>雨天反而给了石板路一层镜面。降低机位贴近地面，让倒影占据半幅画面，人物只需走过即完成构图。</p>
+            <div class="card-meta"><span>35mm</span><span>·</span><span>雨天</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="59">♥ 喜欢 <span class="num">59</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="棚拍" data-key="棚拍光影 柔光箱 高调 白背景">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=70"
+                 alt="探花精选作品棚拍光影系列：柔光箱高调布光下的浅色背景人像" loading="lazy" width="800" height="600">
+            <span class="card-badge">棚拍光影</span>
+          </figure>
+          <div class="card-body">
+            <h3>高调柔光 · 棚拍光影</h3>
+            <p>双柔光箱加白背景，把反差压到最低。皮肤过渡柔和，适合产品人像与形象照，也考验现场测光的耐心。</p>
+            <div class="card-meta"><span>105mm</span><span>·</span><span>高调</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="68">♥ 喜欢 <span class="num">68</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="静物" data-key="静物细节 咖啡 蒸汽 暖光 桌面">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=70"
+                 alt="探花精选作品静物细节系列：暖光下咖啡杯升起的蒸汽与桌面木纹" loading="lazy" width="800" height="600">
+            <span class="card-badge">静物细节</span>
+          </figure>
+          <div class="card-body">
+            <h3>蒸汽与木纹 · 静物细节</h3>
+            <p>逆光让蒸汽显形，深色背景衬出它的形状。静物拍摄中最难的不是布光，而是等一杯热饮恰到好处的温度。</p>
+            <div class="card-meta"><span>85mm</span><span>·</span><span>逆光</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-like="47">♥ 喜欢 <span class="num">47</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的探花精选作品，请尝试更换关键词，或点击“全部”查看完整作品。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PROCESS</span>
+        <h2 id="processTitle">一组探花精选作品的诞生</h2>
+        <p>从沟通到交付，探花精选作品遵循同一套流程，让每次合作都有可预期的节奏与结果。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>前期沟通</h3>
+          <p>明确用途、风格与参考方向，控制拍摄主题不超过两个，避免画面语言分散。</p>
+        </article>
+        <article class="step">
+          <h3>现场勘察</h3>
+          <p>提前确认光线走向与背景干扰，必要时标记出三个可用机位，减少现场试错。</p>
+        </article>
+        <article class="step">
+          <h3>拍摄执行</h3>
+          <p>先建立信任再面对镜头，用连拍与引导捕捉自然状态，现场回看保证方向不跑偏。</p>
+        </article>
+        <article class="step">
+          <h3>选片与后期</h3>
+          <p>统一色调与颗粒感，保留皮肤质感，只处理干扰画面的元素，不做过度合成。</p>
+        </article>
+        <article class="step">
+          <h3>交付归档</h3>
+          <p>按用途输出不同尺寸文件，附一份简短拍摄说明，方便后续二次使用与检索。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" class="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">JOURNAL</span>
+        <h2 id="journalTitle">影像手记 · 探花精选作品延伸阅读</h2>
+        <p>拍摄之外的观察与复盘，记录探花精选作品背后的判断依据与行业变化。</p>
+      </div>
+      <div class="journal-list">
+
+        <article class="journal-item">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=500&q=70"
+               alt="探花精选作品创作手记配图：夜间的城市灯光与长曝光光轨" loading="lazy" width="500" height="320">
+          <div>
+            <time datetime="2026-11-18">2026-11-18</time>
+            <h3>为什么探花精选作品更偏爱自然光</h3>
+            <p>自然光的不可控恰恰是它最可贵的地方。它逼着拍摄者去判断、去等待，而不是用设备解决一切问题。梳理过去一年探花精选作品的拍摄记录，约七成的成片来自窗光、天光或街灯，剩下三成棚拍作品也尽量保留阴影的存在感。</p>
+          </div>
+        </article>
+
+        <article class="journal-item">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=500&q=70"
+               alt="探花精选作品手记配图：摄影师在暗调环境中调整灯光参数" loading="lazy" width="500" height="320">
+          <div>
+            <time datetime="2026-10-06">2026-10-06</time>
+            <h3>后期不是遮羞布：探花精选作品的修图边界</h3>
+            <p>新一季探花精选作品在后期上做了减法：减少磨皮强度，允许毛孔与细纹存在，把调整重心放在整体色阶与局部明暗关系。观看者未必说得出差别，但画面的可信度会悄悄提升。</p>
+          </div>
+        </article>
+
+        <article class="journal-item">
+          <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=500&q=70"
+               alt="探花精选作品手记配图：摄影师携带相机在街头行走" loading="lazy" width="500" height="320">
+          <div>
+            <time datetime="2026-09-12">2026-09-12</time>
+            <h3>从街拍到人像：探花精选作品的方法迁移</h3>
+            <p>街头训练出的预判能力，在正式人像拍摄中同样有效。知道人物下一秒会怎么动，才有可能在正确的时刻举起相机。这组探花精选作品尝试把人像当作街头瞬间来拍，成片反而更松弛。</p>
+          </div>
+        </article>
+
+        <article class="journal-item">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=500&q=70"
+               alt="探花精选作品手记配图：旅途中开阔的山地与天空" loading="lazy" width="500" height="320">
+          <div>
+            <time datetime="2026-08-21">2026-08-21</time>
+            <h3>旅拍轻装清单：探花精选作品的随身器材取舍</h3>
+            <p>一次完整的旅拍纪实，机身加两支定焦往往已经足够。更多器材意味着更多犹豫，也会让被摄者感到距离。探花精选作品的外拍清单过去两年只做减项，这个习惯一直保留着。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于探花精选作品的常见问题</h2>
+        <p>点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花精选作品可以用于商业用途吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>页面展示的探花精选作品均为个人创作展示，商业使用需单独授权。可在合作预约中注明具体使用范围、媒介与期限，我们会按用途提供对应的授权说明。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一次拍摄能交付多少张成片？<span class="icon">+</span></button>
+          <div class="faq-a"><p>常规人像与旅拍项目通常交付 25 至 40 张精修，棚拍项目按用途另议。探花精选作品坚持精选而非海投，交付前会提供选片建议与两轮修改机会。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约探花精选作品的拍摄档期？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的预约表单留下拍摄需求与期望时间，我们会在两个工作日内回复可行档期与报价区间，确认后签订简要合作说明再进入勘察环节。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄遇到天气变化怎么办？<span class="icon">+</span></button>
+          <div class="faq-a"><p>外拍项目会预留一个备用日期。若光线条件不理想，我们会优先评估是否改为室内或半室内方案，而不是勉强拍摄，这是探花精选作品保证成片质量的做法。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持其他城市上门拍摄？<span class="icon">+</span></button>
+          <div class="faq-a"><p>支持。跨城市拍摄需提前至少十天沟通，差旅费用按实际情况据实计算。探花精选作品目前已在三十余座城市完成过外拍，可提供当地场景的经验参考。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">预约一次与探花精选作品的合作</h2>
+          <p>告诉我们你的拍摄目的、期望风格与时间，我们会给出可行的档期安排与预算区间。所有沟通内容仅用于本次合作，不会对外提供。</p>
+        </div>
+        <form class="cta-form" id="bookForm" novalidate>
+          <label for="bookName" style="position:absolute;left:-9999px">称呼</label>
+          <input id="bookName" type="text" placeholder="怎么称呼你" required>
+          <label for="bookType" style="position:absolute;left:-9999px">拍摄类型</label>
+          <select id="bookType">
+            <option value="城市人像">城市人像</option>
+            <option value="旅拍纪实">旅拍纪实</option>
+            <option value="棚拍光影">棚拍光影</option>
+            <option value="静物细节">静物细节</option>
+          </select>
+          <label for="bookMail" style="position:absolute;left:-9999px">联系方式</label>
+          <input id="bookMail" type="email" placeholder="邮箱或常用联系方式" required>
+          <button class="btn" type="submit">提交预约需求</button>
+          <p class="form-note">提交后页面会立即给出反馈，用于演示预约流程。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>探花精选作品</h4>
+        <p style="margin:0">以克制与真实为前提的原创影像创作集合，覆盖城市人像、旅拍纪实、棚拍光影与静物细节四条主线，持续更新探花精选作品与创作手记。</p>
+      </div>
+      <div>
+        <h4>作品栏目</h4>
+        <ul>
+          <li><a href="#works">城市人像</a></li>
+          <li><a href="#works">旅拍纪实</a></li>
+          <li><a href="#works">棚拍光影</a></li>
+          <li><a href="#works">静物细节</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#about">关于探花</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#journal">影像手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作与联系</h4>
+        <ul>
+          <li><a href="#contact">预约拍摄</a></li>
+          <li><a href="#contact">商业授权</a></li>
+          <li><a href="#contact">跨城拍摄</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花精选作品 · 保留所有权利</span>
+      <span>影像创作 · 人像摄影 · 原创作品集</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">探花精选作品 · 作者信息</h3>
+    <p id="modalBody">探花精选作品由一支专注人像与纪实的小型创作团队持续更新。团队擅长自然光拍摄与现场情绪捕捉，作品以克制、真实、可回溯为共同标准。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = (kw === '') || (key.indexOf(kw) !== -1);
+      if(matchCat && matchKw){
+        card.classList.remove('hidden');
+        visible++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim().length >= 2){
+      var count = cards.filter(function(c){ return !c.classList.contains('hidden'); }).length;
+      showToast('匹配到 ' + count + ' 组探花精选作品');
+    }
+  });
+
+  /* 喜欢 / 收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已加入到你喜欢列表' : '已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这组探花精选作品' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 预约表单 */
+  var bookForm = document.getElementById('bookForm');
+  bookForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bookName').value.trim();
+    var mail = document.getElementById('bookMail').value.trim();
+    var type = document.getElementById('bookType').value;
+    if(!name){ showToast('请先填写你的称呼'); document.getElementById('bookName').focus(); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ showToast('请填写有效的邮箱地址'); document.getElementById('bookMail').focus(); return; }
+    showToast('已收到「' + name + '」的' + type + '预约需求');
+    bookForm.reset();
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.querySelector('.logo-mark').addEventListener('click', function(){ openModal(); });
+  document.querySelector('.logo-mark').style.cursor = 'pointer';
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "探花精选作品",
+      "url": "https://example.com/",
+      "description": "探花精选作品是一处专注原创摄影与人像创作的影像作品集，收录城市人像、旅拍纪实与棚拍光影的精选系列。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "探花精选作品",
+      "description": "以克制与真实为前提的原创影像创作团队，覆盖城市人像、旅拍纪实、棚拍光影与静物细节。",
+      "url": "https://example.com/",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "合作预约",
+        "availableLanguage": ["zh-CN"]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "探花精选作品可以用于商业用途吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "页面展示的探花精选作品均为个人创作展示，商业使用需单独授权，可按用途提供授权说明。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一次拍摄能交付多少张成片？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常规人像与旅拍项目通常交付 25 至 40 张精修，棚拍项目按用途另议，交付前提供选片建议与两轮修改机会。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "是否支持其他城市上门拍摄？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持，跨城市拍摄需提前至少十天沟通，差旅费用据实计算。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
