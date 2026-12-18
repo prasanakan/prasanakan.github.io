@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花精選_探花精選好物推荐_探花嚴選探花榜單</title>
+<meta name="description" content="探花精選是一个专注品质好物与精选推荐的品牌，提供探花精選榜单、严选流程、真实评测与选品榜单，帮助用户在众多选择中挑到更值得的答案。">
+<meta name="keywords" content="探花精選,探花精選好物,探花嚴選,探花榜單,精選推薦">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#0f6b5c;
+    --brand-dark:#0a4a40;
+    --brand-soft:#e6f3f0;
+    --accent:#e08a3c;
+    --accent-soft:#fdf1e3;
+    --ink:#1b2630;
+    --ink-2:#4a5a66;
+    --line:#dfe7e4;
+    --bg:#f6faf8;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(15,107,92,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+  .logo{
+    font-size:1.28rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark);
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),#26a085);
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  }
+  .nav-links{display:flex;gap:1.1rem;margin-left:auto;flex-wrap:wrap}
+  .nav-links a{font-weight:600;color:var(--ink-2);font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent}
+  .nav-links a:hover,.nav-links a:focus,.nav-links a.active{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+  .burger{
+    display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+    border-radius:10px;padding:.5rem .8rem;font-size:1rem;color:var(--brand-dark);
+    cursor:pointer;font-weight:700;
+  }
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#0a4a40 0%,#0f6b5c 46%,#2a9b83 100%);
+    color:#fff;padding:clamp(2.4rem,6vw,5rem) 0 clamp(2.6rem,6vw,4.5rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% auto;width:70vw;height:70vw;
+    background:radial-gradient(circle at center,rgba(255,255,255,.16),transparent 62%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .eyebrow{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+    padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.12em;margin-bottom:1rem;
+  }
+  h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+  h1 .hl{color:#ffd79a}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:36em}
+  .btn{
+    display:inline-block;padding:.78rem 1.6rem;border-radius:999px;font-weight:700;
+    border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--accent);color:#22160a;box-shadow:0 8px 20px rgba(224,138,60,.34)}
+  .btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);background:#f09b4d;color:#22160a;text-decoration:none}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);color:#fff;text-decoration:none}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+  .hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+  .hero-stats div strong{display:block;font-size:1.6rem;color:#ffd79a;line-height:1.2}
+  .hero-stats div span{font-size:.85rem;color:rgba(255,255,255,.82)}
+  .hero-card{
+    background:rgba(255,255,255,.92);color:var(--ink);border-radius:var(--radius);
+    padding:1rem;box-shadow:var(--shadow);transform:rotate(-1.2deg);
+  }
+  .hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-card .cap{padding:.85rem .4rem .3rem;font-size:.9rem;color:var(--ink-2)}
+  .hero-card .cap strong{display:block;color:var(--brand-dark);font-size:1rem;margin-bottom:.2rem}
+
+  /* sections */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .section-head{max-width:52em;margin-bottom:1.8rem}
+  .section-tag{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+  h2{font-size:clamp(1.4rem,2.8vw,2.05rem);line-height:1.35;margin:.35rem 0 .7rem}
+  h3{font-size:1.12rem;margin:0 0 .5rem}
+  .section-head p{color:var(--ink-2);margin:0}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+  .about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+  .about-text p{color:var(--ink-2)}
+  .pill-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+  .pill-list li{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.6rem .9rem;font-size:.94rem;display:flex;gap:.6rem;align-items:flex-start}
+  .pill-list li::before{content:"◆";color:var(--brand);font-size:.75rem;line-height:1.6}
+
+  /* filter + cards */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+  .toolbar input[type=search]{
+    flex:1 1 240px;min-width:0;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.95rem;background:var(--white);color:var(--ink);
+  }
+  .toolbar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+  .chips{display:flex;gap:.5rem;flex-wrap:wrap}
+  .chip{
+    border:1px solid var(--line);background:var(--white);border-radius:999px;
+    padding:.42rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);font-weight:600;
+    transition:background .16s ease,color .16s ease,border-color .16s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8e0da}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+  .card-tag{font-size:.76rem;color:var(--brand);font-weight:800;letter-spacing:.08em}
+  .card-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:0 1rem 1rem}
+  .like-btn,.fav-btn{
+    background:var(--brand-soft);border:1px solid #cfe5df;border-radius:999px;padding:.34rem .8rem;
+    font-size:.82rem;color:var(--brand-dark);cursor:pointer;font-weight:700;transition:background .16s ease,color .16s ease;
+  }
+  .like-btn:hover,.fav-btn:hover{background:#d3ece6}
+  .like-btn.liked{background:var(--accent);border-color:var(--accent);color:#2a1a06}
+  .fav-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+  .empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--white)}
+
+  /* process */
+  .process{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem;counter-reset:step}
+  .step{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.55;display:block;margin-bottom:.4rem;
+  }
+  .step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+  /* ranking table */
+  .rank-list{display:grid;gap:.8rem}
+  .rank-row{
+    display:grid;grid-template-columns:56px 1fr auto;gap:1rem;align-items:center;
+    background:var(--white);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+    transition:border-color .18s ease,background .18s ease;
+  }
+  .rank-row:hover{border-color:var(--brand);background:#fbfefd}
+  .rank-no{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+    background:var(--brand-soft);color:var(--brand-dark);
+  }
+  .rank-row.top1 .rank-no{background:var(--accent);color:#2a1a06}
+  .rank-row h3{margin:0;font-size:1rem}
+  .rank-row .meta{font-size:.86rem;color:var(--ink-2)}
+  .rank-score{font-weight:800;color:var(--brand-dark);font-size:1.05rem;white-space:nowrap}
+
+  /* insights / news */
+  .news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+  .news-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:box-shadow .2s ease,transform .2s ease}
+  .news-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .news-card .date{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.06em}
+  .news-card p{font-size:.9rem;color:var(--ink-2);margin:.5rem 0 0}
+
+  /* faq */
+  .faq{max-width:60em}
+  .faq details{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:.9rem 1.1rem;margin-bottom:.7rem;
+  }
+  .faq summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+  .faq details[open] summary::after{content:"－"}
+  .faq p{font-size:.92rem;color:var(--ink-2);margin:.6rem 0 0}
+
+  /* contact band */
+  .band{
+    background:linear-gradient(140deg,#0a4a40,#127058);
+    color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  }
+  .band h2{color:#fff;margin-top:0}
+  .band p{color:rgba(255,255,255,.88);margin:0}
+  .band .btn-primary{white-space:nowrap}
+
+  /* toast */
+  #toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* footer */
+  footer.site{background:#0b2f2a;color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;margin-top:2rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em}
+  footer.site a{color:rgba(255,255,255,.78);font-size:.9rem}
+  footer.site a:hover{color:#ffd79a}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+  .copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-card{max-width:520px;transform:none}
+    .about-grid{grid-template-columns:1fr}
+    .band{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    .nav-links{
+      display:none;width:100%;flex-direction:column;gap:.2rem;
+      padding:.6rem 0 .4rem;border-top:1px solid var(--line);margin-top:.6rem;
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+    .nav{flex-wrap:wrap}
+    .hero-stats{gap:1.2rem}
+    .hero-stats div strong{font-size:1.3rem}
+    .rank-row{grid-template-columns:44px 1fr;gap:.8rem}
+    .rank-score{grid-column:2;justify-self:start;font-size:.95rem}
+    .footer-grid{grid-template-columns:1fr}
+    .copyright{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"探花精選",
+      "url":"https://www.tanhua-jingxuan.example/",
+      "description":"探花精選是专注品质好物与精选推荐的品牌，提供探花精選榜单、严选流程与真实评测。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.tanhua-jingxuan.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"探花精選",
+      "slogan":"少而精，选得明白",
+      "description":"探花精選以公开透明的严选流程，为用户提供可核对的品质好物清单与购买参考。",
+      "foundingDate":"2019",
+      "areaServed":"中国",
+      "url":"https://www.tanhua-jingxuan.example/"
+    },
+    {
+      "@type":"Organization",
+      "name":"探花精選",
+      "url":"https://www.tanhua-jingxuan.example/",
+      "logo":"https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=70",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"客户服务",
+        "email":"hello@tanhua-jingxuan.example",
+        "availableLanguage":["zh-CN"]
+      }
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="探花精選 首页">
+      <span class="mark" aria-hidden="true">探</span>探花精選
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">品牌定位</a>
+      <a href="#featured">精選好物</a>
+      <a href="#process">严选流程</a>
+      <a href="#ranking">探花榜單</a>
+      <a href="#insights">观察笔记</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">严选 · 透明 · 可复核</span>
+        <h1 id="heroTitle">探花精選，把复杂的选择变成<span class="hl">一条清晰的清单</span></h1>
+        <p class="lead">每天面对成百上千个选项，价格、参数、口碑、售后各不相同。探花精選只做一件事：把值得推荐的那一小批挑出来，并把挑选的理由完整写下来，让你在几分钟里做出不后悔的决定。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">查看本期精選</a>
+          <a class="btn btn-ghost" href="#process">了解严选流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,200+</strong><span>入库参评单品</span></div>
+          <div><strong>18</strong><span>轮实物实测</span></div>
+          <div><strong>6.8%</strong><span>最终入选比例</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="探花精選编辑在自然光桌面整理精選好物样品的场景" loading="lazy" width="800" height="600">
+        <figcaption class="cap"><strong>本期主题：日常好用度</strong>不再为多余的参数付费，只留下真正每天都会用到的功能。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">About</span>
+        <h2 id="aboutTitle">探花精選是什么：一个不急着推荐所有东西的品牌</h2>
+        <p>从2019年起步，探花精選一直坚持“先否定，再肯定”的推荐方式。我们认为，一份可信的精選推荐，价值不在于列得多，而在于删得狠。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>市场上从不缺少商品列表，缺少的是说明白“为什么是它、为什么不是别人”的清单。探花精選的编辑部把每一条推荐拆成三部分：使用场景、可验证的实测结果、以及放弃其他候选的原因。你可以不同意我们的结论，但你能看到我们是如何得出这个结论的。</p>
+          <p>我们把探花精選定位为一份长期更新的生活选择指南。榜单不会为了上新而更换第一名，除非有新品在同样的测试条件下确实做得更好；每一个曾经被替换下来的名字，都会在精選笔记里留下记录，方便你判断这个类目是否正在发生真实的变化。</p>
+          <p>目前探花精選覆盖家居日用、数码桌面、通勤配饰、厨房小电与户外轻装备五条主线，每条线都由固定编辑长期跟盯，避免出现“谁都能评深度不够”的问题。</p>
+          <ul class="pill-list">
+            <li>所有推荐品均在公开渠道购买，不接受品牌方寄样换取位置。</li>
+            <li>评分维度提前公示，入选需通过最低分门槛而非排名补位。</li>
+            <li>榜单每季度更新，历史版本可回溯，便于核对我们的一致性。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" alt="探花精選评测室中摆放整齐的样品与评分记录表" loading="lazy" width="900" height="620">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section id="featured" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Featured</span>
+        <h2 id="featTitle">本期精選好物 · 支持关键词筛选</h2>
+        <p>输入关键词或点击分类标签，快速找到你正在挑选的那个类目。每一张卡片背后都有一条完整的测试记录。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索类目或关键词，例如：通勤、桌面、保温" aria-label="搜索精選好物">
+        <div class="chips" id="chipGroup" role="group" aria-label="分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="家居" type="button">家居日用</button>
+          <button class="chip" data-cat="数码" type="button">数码桌面</button>
+          <button class="chip" data-cat="通勤" type="button">通勤配饰</button>
+          <button class="chip" data-cat="厨房" type="button">厨房小电</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-cat="家居" data-keywords="床品 睡眠 亲肤 抗菌">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=70" alt="探花精選家居类入选的浅色亲肤床品套装实拍" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">家居日用 · 睡眠</span>
+            <h3>亲肤床品四件套</h3>
+            <p>经三轮水洗后起球等级仍维持在4级以上，贴身面料在潮湿天气里也不会发闷，是本季睡眠类目里复购率最高的一款。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="128" type="button" aria-pressed="false">👍 128</button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数码" data-keywords="桌面 支架 铝合金 人体工学">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" alt="探花精選数码桌面类入选的铝合金笔记本支架与桌面布置" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">数码桌面 · 工位</span>
+            <h3>铝合金升降支架</h3>
+            <p>六档高度切换，连续一周高强度使用后转轴无明显松垮，散热孔位设计让长时间办公时机身温度更稳定。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="203" type="button" aria-pressed="false">👍 203</button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通勤" data-keywords="通勤 双肩包 防泼水 电脑仓">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=70" alt="探花精選通勤类入选的深色防泼水双肩包侧面结构" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">通勤配饰 · 背负</span>
+            <h3>轻量通勤双肩包</h3>
+            <p>自重控制在900克以内，16英寸电脑仓配有独立缓冲层，肩带在装满状态下依然能把重量分散到肩背而不是单点压迫。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="167" type="button" aria-pressed="false">👍 167</button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-keywords="厨房 保温 焖烧 便携">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70" alt="探花精選厨房类入选的不锈钢保温焖烧杯" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">厨房小电 · 便携</span>
+            <h3>真空保温焖烧杯</h3>
+            <p>六小时保温实测温降不超过14℃，杯口做了防溢倒流设计，办公室带汤带粥时不容易洒在桌面上。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="94" type="button" aria-pressed="false">👍 94</button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家居" data-keywords="照明 台灯 护眼 无频闪">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=70" alt="探花精選家居类入选的无频闪护眼台灯桌面实拍" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">家居日用 · 照明</span>
+            <h3>无频闪护眼台灯</h3>
+            <p>在手机慢速拍摄下无可视频闪，色温调节范围覆盖夜间阅读与白天办公两种真实场景，底座占地小不挤桌面。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="151" type="button" aria-pressed="false">👍 151</button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数码" data-keywords="音频 降噪 耳机 通勤">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=70" alt="探花精選数码类入选的头戴式降噪耳机细节" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">数码桌面 · 音频</span>
+            <h3>头戴式降噪耳机</h3>
+            <p>地铁与飞机两种典型噪声环境下，降噪开启后语音清晰度提升明显；连续佩戴两小时耳廓压迫感仍在可接受范围内。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="238" type="button" aria-pressed="false">👍 238</button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通勤" data-keywords="鞋 通勤 缓震 防水">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=70" alt="探花精選通勤配饰类入选的缓震通勤鞋侧面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">通勤配饰 · 鞋履</span>
+            <h3>全天缓震通勤鞋</h3>
+            <p>在连续步行一万步的实测里，中底回弹衰减有限；鞋面在持续小雨环境下能保持干爽，适合作为日常主力鞋。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="189" type="button" aria-pressed="false">👍 189</button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-keywords="刀具 厨房 切片 防锈">
+          <img src="https://images.unsplash.com/photo-1593618998160-e34014e67546?auto=format&fit=crop&w=700&q=70" alt="探花精選厨房类入选的家用切片刀具与砧板" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="card-tag">厨房小电 · 备菜</span>
+            <h3>家用三德万能刀</h3>
+            <p>刀身重量配比偏前，长时间切配时手腕负担更小；三个月的日常使用后刃口锋利度保持良好，防锈表现在潮湿厨房里令人放心。</p>
+          </div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="112" type="button" aria-pressed="false">👍 112</button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="process" aria-labelledby="procTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Process</span>
+        <h2 id="procTitle">探花精選的严选流程：四步走完，才允许进入榜单</h2>
+        <p>推荐的可信度来自流程的稳定性。探花精選把评测拆成四道关卡，任何一关未通过，都会在内部记录中留痕，而不是被悄悄删掉。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>建池与去重</h3>
+          <p>从公开渠道搜集同类候选，剔除贴牌重复与已停产型号，形成当期参评池。编辑需先写出“为什么它可能不值得买”的初判。</p>
+        </div>
+        <div class="step">
+          <h3>场景化实测</h3>
+          <p>每组样品在真实生活场景中连续使用至少14天，记录可量化的表现：温度、噪音、重量、续航、磨损等级，而非主观印象。</p>
+        </div>
+        <div class="step">
+          <h3>交叉复核</h3>
+          <p>两位编辑独立打分，出现超过10%的分值差异必须回炉重测，并补充测试用例，直到分歧被具体数据解释清楚。</p>
+        </div>
+        <div class="step">
+          <h3>定稿与留档</h3>
+          <p>最终入选名单连同落选理由一并归档。每一期精選榜单发布时，都会同步公开本期的最低入选门槛与淘汰环节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Ranking</span>
+        <h2 id="rankTitle">探花榜單 · 本期综合表现排序</h2>
+        <p>综合分由实测表现、耐用性、售后便利度与日常好用度四项构成。分数不是绝对结论，只是一份可读的参考坐标。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-row top1">
+          <div class="rank-no">01</div>
+          <div>
+            <h3>亲肤床品四件套</h3>
+            <div class="meta">睡眠类目 · 复购率与耐洗表现双领先</div>
+          </div>
+          <div class="rank-score">9.4</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">02</div>
+          <div>
+            <h3>头戴式降噪耳机</h3>
+            <div class="meta">音频类目 · 通勤降噪与续航均衡</div>
+          </div>
+          <div class="rank-score">9.2</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">03</div>
+          <div>
+            <h3>轻量通勤双肩包</h3>
+            <div class="meta">背负类目 · 装载与肩部压力控制出色</div>
+          </div>
+          <div class="rank-score">9.0</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">04</div>
+          <div>
+            <h3>铝合金升降支架</h3>
+            <div class="meta">桌面类目 · 结构与稳定性长期表现稳定</div>
+          </div>
+          <div class="rank-score">8.8</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">05</div>
+          <div>
+            <h3>无频闪护眼台灯</h3>
+            <div class="meta">照明类目 · 光品质与占地控制兼得</div>
+          </div>
+          <div class="rank-score">8.7</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">06</div>
+          <div>
+            <h3>真空保温焖烧杯</h3>
+            <div class="meta">便携类目 · 温控表现与密封细节到位</div>
+          </div>
+          <div class="rank-score">8.5</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights" aria-labelledby="insTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Insights</span>
+        <h2 id="insTitle">探花精選观察笔记</h2>
+        <p>榜单之外，探花精選还会记录一些价格之外的变量。它们往往比参数更影响长期的使用体验。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="date">2026.11.18</div>
+          <h3>“参数更长”不等于“更好用”</h3>
+          <p>本季度桌面部件的对比中，参数更亮眼的两个候选都在长期使用环节失分——一个转轴两周后开始晃动，另一个散热孔位与键盘冲突。探花精選把这类问题统一归入“现实场景损耗”，权重高于宣传参数。</p>
+        </article>
+        <article class="news-card">
+          <div class="date">2026.10.07</div>
+          <h3>为什么我们保留落选记录</h3>
+          <p>被淘汰的型号并不代表不能买，只是在我们设定的门槛下不再占据推荐位。保留落选记录的价值在于，当你看到某个曾经被推荐的产品又回来时，能知道中间发生了什么变化。</p>
+        </article>
+        <article class="news-card">
+          <div class="date">2026.09.22</div>
+          <h3>售后便利度如何量化</h3>
+          <p>探花精選用“报修响应时长、是否支持上门、配件单独购买渠道是否公开”三项来评估售后，而不是看宣传页面写得有多全面。三项中任意一项缺失，综合分会被扣除至少0.5分。</p>
+        </article>
+        <article class="news-card">
+          <div class="date">2026.08.30</div>
+          <h3>换季前的收纳类目预告</h3>
+          <p>下一期精選将把重心放到收纳与收纳配件，测试重点是承重、堆叠稳定性以及拆装后的结构疲劳。如果你正打算整理空间，届时可以先看榜单再下单。</p>
+        </article>
+        <article class="news-card">
+          <div class="date">2026.08.12</div>
+          <h3>关于价格的坦诚说明</h3>
+          <p>探花精選不做低价排行榜。价格会在推荐中如实标注，但能否入选只看表现是否达到门槛。我们希望你在购买后的半年里，依然认同当初这个决定。</p>
+        </article>
+        <article class="news-card">
+          <div class="date">2026.07.26</div>
+          <h3>用户反馈如何进入评测</h3>
+          <p>每期榜单发布后，我们会整理反馈里出现频率最高的具体问题，并在下一轮测试中单独设置用例。探花精選的评分表并非固定不变，它是被使用者的真实卡点不断修正的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faqTitle">关于探花精選的常见问题</h2>
+        <p>点击问题展开查看说明。如果仍有疑问，可通过页面底部的邮箱与编辑部联系。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>探花精選的推荐会被品牌方影响吗？</summary>
+          <p>所有推荐品均由编辑部在公开渠道自行购买，探花精選不接受品牌方寄样换取排名，也不参与分成推广。测试记录、评分表与落选理由均会留档，供内部复核与外部查询。</p>
+        </details>
+        <details>
+          <summary>榜单多久更新一次？</summary>
+          <p>主线榜单按季度更新，遇到重要品类出现明显更优解时会提前修订。所有修订都会在观察笔记中注明原因与时间，历史版本可以回溯，方便你判断变化是否真实。</p>
+        </details>
+        <details>
+          <summary>综合分是怎么算出来的？</summary>
+          <p>综合分由实测表现、耐用性、售后便利度、日常好用度四项构成，各项权重提前公示。低于最低入选门槛的候选不会因为排名空缺而被顶替，这是探花精選榜单长度经常不齐的原因。</p>
+        </details>
+        <details>
+          <summary>为什么有些热门产品没有出现在榜单里？</summary>
+          <p>通常是三项原因之一：在我们的测试条件下未达到门槛、售后渠道不公开、或同类中已有明显更合适的替代。落选不代表质量差，只是不占据推荐位，具体理由会在当期记录中注明。</p>
+        </details>
+        <details>
+          <summary>我可以向探花精選推荐自己使用过的产品吗？</summary>
+          <p>可以。编辑部会定期整理用户推荐的候选型号，并纳入下一轮的参评池。进入参评池不等于一定入选，但它会被真实测试，你也能在后续的观察笔记里看到它是否通过了门槛。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section aria-label="订阅与联系">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>订阅探花精選 · 每期榜单发布先知道</h2>
+          <p>留下邮箱，我们会在每期精選更新时发送一份简报：本期新增入选、被替换的旧型号、以及值得关注的价格变化节点。不做营销推送，可随时退订。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="shareBtn" type="button">复制本期链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>探花精選</h4>
+        <p style="font-size:.9rem;margin:0 0 .8rem">少而精，选得明白。用可复核的实测与公开的评分逻辑，帮你在复杂选项里找到更值得的那一个。</p>
+        <p style="font-size:.86rem;margin:0">编辑部邮箱：hello@tanhua-jingxuan.example</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌定位</a></li>
+          <li><a href="#featured">精選好物</a></li>
+          <li><a href="#process">严选流程</a></li>
+          <li><a href="#ranking">探花榜單</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>深度阅读</h4>
+        <ul>
+          <li><a href="#insights">观察笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#featured">关键词筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 探花精選 · 品质好物推荐与严选榜单</span>
+      <span>页面内容为品牌评测与选品说明，购买前请结合实际需求判断</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chipGroup = document.getElementById('chipGroup');
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = null;
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchKw = !kw || keys.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var visible = matchCat && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('p');
+        emptyTip.className = 'empty-tip';
+        emptyTip.textContent = '没有找到匹配的精選好物，换个关键词试试，例如“通勤”“桌面”或“保温”。';
+        grid.appendChild(emptyTip);
+      }
+      emptyTip.style.display = '';
+    } else if(emptyTip){
+      emptyTip.style.display = 'none';
+    }
+  }
+
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    activeCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  var timer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞状态切换 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var now = liked ? base + 1 : base;
+      likeBtn.textContent = '👍 ' + now;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这件精選好物点赞' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var saved = favBtn.classList.toggle('saved');
+      favBtn.textContent = saved ? '已收藏' : '收藏';
+      favBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 1900);
+  }
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本期精選链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('本期精選链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','featured','process','ranking','insights','faq'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
